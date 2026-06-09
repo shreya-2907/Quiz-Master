@@ -24,3 +24,10 @@ during B.Tech 1st Year at Jaypee Institute of Technology.
 ```bash
 gcc quiz_master.c -o quiz_master.exe
 quiz_master.exe
+
+## 🖼️ How It Works
+
+	1.	Sign up or log in with your username & password
+	2.	Choose a subject and difficulty level
+	3.	Answer 5 timed questions (15 sec each)
+	4.	View your score, accuracy & quiz history anytime
